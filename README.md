@@ -29,3 +29,6 @@ To find out the requirements for it to be accepted
 ### YOU CAN FIND FOR EXAMPLE HERE:
 
 https://github.com/Alternate-Universe-Team/Scratch-OCs-but-AUfied/tree/main/Lists/Horror%20AU/elsqued
+
+
+Originally, all assets were licensed under CC BY-SA 2.0, but our/my modified versions are all licensed under CC BY-SA 4.0
