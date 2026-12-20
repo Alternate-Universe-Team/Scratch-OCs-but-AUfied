@@ -4,7 +4,7 @@ All oc's made on the website Scratch but AUfied (4 fun lol)
 
 ## IMPORTANT:
 
-All AUfied sprites are licensed under the same license as those on the Scratch website for legal reasons; therefore, this repository is licensed under the Creative Commons Attribution-ShareAlike 2.0 license.
+All AUfied sprites are licensed under the same license as those on the Scratch website for legal reasons, therefore, this repository is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license.
 
 ALL MODIFIED ASSETS ARE LEGALLY PERMITTED UNDER THE SAME LICENSE, EXCEPT THOSE CREATED ON OR AFTER January 22, 2026, BECAUSE THE SCRATCH TEAM HAS CHANGED THEIR TERMS OF USE, ETC. SO PLEASE USE ONLY
 OC'S THAT WERE CREATED BEFORE January 22, 2026. Thank you for your understanding.
