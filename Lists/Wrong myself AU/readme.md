@@ -1,5 +1,6 @@
 # Notes & Credits:
 
-@elsqued / @hudmaceachern for their OC i / we based from this project you find here:
+Inspired by the Animaniacs concept (FNF), but under a different name for copyright reasons lol
 
-https://scratch.mit.edu/projects/858914504/
+[here](https://www.youtube.com/watch?v=CvTzU40zoaU
+)
